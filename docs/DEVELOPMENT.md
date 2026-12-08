@@ -1,0 +1,29 @@
+# WishParcel development handover
+Updated 2026-12-08 (Singapore). Current release: V2.2 Christmas Music Edition.
+## Start here
+- Production: https://chickycrabby.github.io/wishparcel/
+- Repository: https://github.com/ChickyCrabby/wishparcel
+- Production branch: main; root index.html.
+- Approved review: preview/v2.2/index.html; https://chickycrabby.github.io/wishparcel/preview/v2.2/
+- Release PR: #1 (merged); release commit daeb67180eadf812c5815e89a2442db7f4e7f2e6.
+- Approved production HTML blob: c28c848cbbb752f7854cbe535caf374db0ccc6de. Pages run 47953865802 completed successfully.
+## Product scope and non-negotiables
+WishParcel / 祝福到 is an independent personalized mobile greeting-card project. iPhone first, cloud first, SGD 0 additional cost. No paid assets, APIs, subscriptions, database, tracking, external scripts, camera or microphone access. Christmas is implemented; birthday (cake, animated candles, tap to extinguish and relight) is a future theme, not a shipped feature.
+Premium photorealistic cinematic visuals, not cartoons, CSS geometric trees, low-poly or emoji substitutes. Preserve approved original assets unless user approves new visual direction. Obtain visual approval before developing materially new artwork.
+## Architecture
+Single self-contained HTML with inline CSS and native JS. Three embedded photographic images (lit, dark, timing map) and light coordinates; WebGL renders localized lighting masks, Canvas fallback; separate snowfall canvas; DOM personalized text. No real-time physically based 3D or exact handwritten stroke tracing. Creator and recipient views share the same page. URL fragment uses URLSearchParams, e.g. #to=Sarah or #to=小明 (percent encoded), optional wish. Blank wish uses default greeting. Keep existing links compatible. Validate name (1–48) and message (up to 140) and render user text via textContent. Do not silently change privacy model.
+## Christmas experience
+Recipient opens link, sees “A Christmas Surprise For You”, subtitle “Someone is sending you a little Christmas magic.”, “Open Your Christmas Gift” button and pulsing “♫ Enjoy with sound”. Tap unlocks Web Audio and starts animation; no audio autoplay before user gesture. Music is original synthesized arrangement of public-domain Jingle Bells chorus, 108 BPM, music box, piano-like tones, metallic bell-like tones and chimes. No external recordings. Speaker control mutes/unmutes; replay resets timeline and stops old voices. Loop continues after animation. Reduced-motion preference skips motion.
+Timeline: 0–2 dim; 2–5 lower lights upward; 5–8 remaining lights and reflections; 8–9 star/chime; 9–11 golden lettering/flourish; 11–12 name/wish; thereafter final scene, snowfall and twinkling. Preserve framing and approved art.
+## Privacy
+Public GitHub repository and static HTTPS hosting; individual cards unlisted, no gallery, noindex/nofollow/noarchive and no-referrer. Fragment not sent in ordinary HTTP requests, but complete URL may be visible in messaging apps, browser history and forwarded links. Anyone with complete link can read/forward it; not authenticated, secret, revocable or expiring. Do not include sensitive personal information. Identity, expiry or revocation require an explicitly approved server-side design.
+## History
+- V1.0: approved photographic Christmas scene and 12-second animation, replay.
+- V2.0: creator, personalized links, preview, clipboard and WhatsApp, default wishes.
+- V2.1: switched query parameters to fragments for unlisted sharing; GitHub Pages production.
+- V2.2: opening screen and gesture-gated synthesized music, synchronized chimes, mute/replay, improved audio initialization and loop scheduling. Separate review branch review/christmas-music and preview path; user approved production after seven iPhone acceptance checks. Main release source matched approved preview.
+## Development workflow
+Read this file and AGENTS.md before changing code. Fetch current main and inspect actual implementation; do not rely on old chat claims. Make focused changes in a new review branch; preserve unrelated code and compare all embedded image bytes. Test locally or via browser tooling when available; distinguish static checks, automated browser runs, real devices and user-reported tests. Publish a separate versioned preview directory via main only when authorized; never replace root index.html before explicit approval. Preview paths are publicly accessible/unlisted, not private. After approval merge with expected head SHA; verify deployed source and Pages workflow, then independently test live HTTPS and mobile. Retain git history for rollback. Update this record after each release.
+## Test checklist and evidence
+V2.2: source/static checks confirmed original three embedded images identical, fragment generation unchanged, approved preview and production blob identical. User explicitly reported all seven iPhone preview tests passed (opening screen, music on tap, synchronization, mute/unmute, replay without overlap, name, looping); user approved production. GitHub Pages production workflow completed successfully. Independent live production browser verification and Android physical tests are not recorded; no dedicated Codex execution environment was available in prior work.
+For future releases: test 320/390px portrait, desktop, iPhone Safari and Android Chrome; English/Chinese long names, spaces, punctuation and special characters, blank message, malformed/oversize links, independent recipient sessions, copy/WhatsApp, no horizontal scrolling, reduced motion, repeated taps/replay, background/resume, audio unsupported/blocked and mute persistence. Test full timeline, star/music cues, loop boundary, no overlapping voices and console errors. Check original production links and no-index/privacy metadata. Record exact environment, result and date; never claim unrun tests passed.
