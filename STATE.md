@@ -23,3 +23,5 @@ Updated 2026-12-08 SGT.
 - HTTPS fetch through web tool inaccessible; independent browser/audio/device tests not performed. BD-03 earlier user acceptance remains 12/12, not BD-05 evidence. Actual music, animation, candle taps, personalization, replay and share links require BD-05 browser/device verification. Public/unlisted preview; SGD 0. No production merge.
 
 - Draft PR #2 created: https://github.com/ChickyCrabby/wishparcel/pull/2 ; unmerged. Pages run 48038811356 latest observed status in_progress, conclusion null. Final user approval still required.
+
+- 2026-12-08 SGT: user confirmed BD-05 HTTPS preview playable on physical iPhone Safari. Detailed BD-05 music synchronization, candle interactions, mute/unmute, replay, personalization/share and Android Chrome acceptance remain unconfirmed. Production approval pending.
