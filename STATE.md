@@ -10,3 +10,9 @@ Updated 2026-12-08 SGT.
 - Status: BD-02/03 user acceptance complete; release approval pending. No birthday production deployment authorized.
 - Next: obtain explicit approval for additive birthday production release, preserving Christmas V2.2 and approved artwork; verify release paths and changes before deployment. SGD 0; no Claude.
 - Handoff: docs/DEVELOPMENT.md.
+
+## BD-04 / BD-05 checkpoint
+- BD-04 implemented on review branch only: deed581 then 4ba1a15. Birthday creator adds Christmas/Birthday selection, native share with clipboard fallback, existing fragment format; Christmas selection uses unchanged production recipient URL. Birthday opening sound cue, adapted Christmas synthesis engine with original Happy Birthday arrangement, music box/piano/bell voices, audio-clock animation, mute and replay; gesture unlock timeout and replay race guards.
+- Verified fetched committed JS parses; 8/8 isolated assertions (input validation including Unicode, Christmas root blob, approved birthday asset blob). URLSearchParams runtime test unavailable in connector execution environment. No actual browser/audio/device execution. BD-03 12/12 user acceptance applies to earlier preview only.
+- BD-05 verification started; pending isolated BD-04 HTTPS preview authorization/publication, Safari/Chrome audio/animation/share tests, background/resume and regression checks. No production changes. No Codex/browser execution tool exposed in this session. SGD 0, no Claude.
+- Next: publish additive versioned preview only with authorization; run BD-05 verification, fix findings; production requires separate explicit approval.
