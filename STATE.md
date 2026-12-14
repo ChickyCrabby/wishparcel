@@ -25,3 +25,8 @@ Updated 2026-12-08 SGT.
 - Draft PR #2 created: https://github.com/ChickyCrabby/wishparcel/pull/2 ; unmerged. Pages run 48038811356 latest observed status in_progress, conclusion null. Final user approval still required.
 
 - 2026-12-08 SGT: user confirmed BD-05 HTTPS preview playable on physical iPhone Safari. Detailed BD-05 music synchronization, candle interactions, mute/unmute, replay, personalization/share and Android Chrome acceptance remain unconfirmed. Production approval pending.
+
+## Production release — 2026-12-14 SGT
+- Owner explicitly approved production release. PR #2 merged into main: 25006d8686ca81d0f44a128c4bc0a474d0cce9d9.
+- Additive homepage birthday creator link: ac4aa0198a22aa74a53a3e4568f1c3cc13f4f734. Root comparison against previous production (removing only new anchor): PASS. Birthday source blob: 1c7b3719be8b000906c060904d83ad2e23c4fb26. Existing Christmas recipient links retain their original path and fragment.
+- Production URLs: https://chickycrabby.github.io/wishparcel/ and https://chickycrabby.github.io/wishparcel/birthday/ . Pages workflow observed: []. Actual production HTTPS playback and full BD-05 device regression not independently verified. SGD 0.
